@@ -1,8 +1,8 @@
 # One Packet, One Genius Upgrade
 
-![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)
-![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/649431326-commits/noodle-upgrade-line/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/649431326-commits/noodle-upgrade-line/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/649431326-commits/noodle-upgrade-line/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/649431326-commits/noodle-upgrade-line/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
 
 A free one-liner entry for the make.fun bounty
 "One Packet, One Genius Upgrade": one sentence, at most 180 characters,
